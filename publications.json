@@ -1,5 +1,33 @@
 [
  {
+  "title": "Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface",
+  "authors": [
+   "Sunil Gentyala",
+   "Suresh Kumar Darisi",
+   "Akhila Kasturi",
+   "Vahiduddin Shariff"
+  ],
+  "venue": "Information Sciences (Elsevier), 2026",
+  "year": 2026,
+  "status": "Journal",
+  "url": "https://doi.org/10.1016/j.ins.2026.124595",
+  "doi": "10.1016/j.ins.2026.124595"
+ },
+ {
+  "title": "LUCID-ICS: An Explainable, LLM-Ready Triage Framework for SCADA/ICS Intrusion Detection",
+  "authors": [
+   "Sunil Gentyala",
+   "Floriano Caprio",
+   "Akhila Kasturi",
+   "John Martin"
+  ],
+  "venue": "IEEE MILCOM 2026",
+  "year": 2026,
+  "status": "Published",
+  "url": "https://ieeexplore.ieee.org/document/11820213",
+  "doi": "10.1109/MILCOM67113.2026.11820213"
+ },
+ {
   "title": "PRAVAL: A Progressive Recursive Agentic AI Framework for End-to-End Vulnerability Assessment Lifecycle Automation",
   "authors": [
    "Sunil Gentyala",
